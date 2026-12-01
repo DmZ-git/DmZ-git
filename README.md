@@ -1,7 +1,7 @@
 # Hello, How are you ? 
-I’m Daniel
+I’m Daniel Zamarioli,
 
-I’m a Computer Engineering student at the Federal University of Mato Grosso (UFMT), Brazil. My interests include applied artificial intelligence, digital signal processing, robotics, control systems, and embedded systems. I enjoy turning theory into practical projects that connect software, algorithms, and hardware.
+A Computer Engineering student at the Federal University of Mato Grosso (UFMT), Brazil. My interests include applied artificial intelligence, digital signal processing, robotics, control systems, and embedded systems. I enjoy turning theory into practical projects that connect software, algorithms, and hardware.
 
 ## Featured Projects
 
